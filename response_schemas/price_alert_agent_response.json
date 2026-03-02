@@ -1,0 +1,48 @@
+{
+  "agent_name": "Price Alert Agent",
+  "agent_id": "69a5235663b9aae72fb96a39",
+  "description": "Monitors current stock prices against user-defined alert thresholds and generates in-app notifications when targets are hit",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alerts_checked": "number",
+    "alerts_triggered": [
+      {
+        "symbol": "string",
+        "condition": "string",
+        "target_price": "number",
+        "current_price": "number",
+        "triggered_at": "string",
+        "message": "string"
+      }
+    ],
+    "current_prices": [
+      {
+        "symbol": "string",
+        "price": "number"
+      }
+    ],
+    "next_check": "string"
+  },
+  "example_response": {
+    "alerts_checked": 0,
+    "alerts_triggered": [
+      {
+        "symbol": "sample string",
+        "condition": "sample string",
+        "target_price": 0,
+        "current_price": 0,
+        "triggered_at": "sample string",
+        "message": "sample string"
+      }
+    ],
+    "current_prices": [
+      {
+        "symbol": "sample string",
+        "price": 0
+      }
+    ],
+    "next_check": "sample string"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "agent_name": "Market Data Agent",
+  "agent_id": "69a5233496e0e3e22def78ee",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "stocks": {
+      "type": "array",
+      "items": {
+        "symbol": { "type": "string" },
+        "name": { "type": "string" },
+        "current_price": { "type": "number" },
+        "previous_close": { "type": "number" },
+        "open": { "type": "number" },
+        "high": { "type": "number" },
+        "low": { "type": "number" },
+        "volume": { "type": "number" },
+        "market_cap": { "type": "number" },
+        "pe_ratio": { "type": "number" },
+        "daily_change_percent": { "type": "number" },
+        "weekly_change_percent": { "type": "number" },
+        "fifty_two_week_high": { "type": "number" },
+        "fifty_two_week_low": { "type": "number" },
+        "historical_data": {
+          "type": "array",
+          "items": {
+            "date": { "type": "string" },
+            "open": { "type": "number" },
+            "high": { "type": "number" },
+            "low": { "type": "number" },
+            "close": { "type": "number" },
+            "volume": { "type": "number" }
+          }
+        }
+      }
+    },
+    "market_status": { "type": "string" },
+    "last_updated": { "type": "string" }
+  }
+}

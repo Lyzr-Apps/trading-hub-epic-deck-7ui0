@@ -1,0 +1,162 @@
+{
+  "agent_name": "Market Intelligence Coordinator",
+  "agent_id": "69a52356f92cf455a85ecc4e",
+  "description": "Coordinates sub-agents to fetch market data, news, and analysis; aggregates results for dashboard rendering",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "string",
+          "name": "string",
+          "current_price": "number",
+          "previous_close": "number",
+          "open": "number",
+          "high": "number",
+          "low": "number",
+          "volume": "number",
+          "market_cap": "number",
+          "pe_ratio": "number",
+          "daily_change_percent": "number",
+          "weekly_change_percent": "number",
+          "fifty_two_week_high": "number",
+          "fifty_two_week_low": "number",
+          "historical_data": [
+            {
+              "date": "string",
+              "open": "number",
+              "high": "number",
+              "low": "number",
+              "close": "number",
+              "volume": "number"
+            }
+          ]
+        }
+      ],
+      "market_status": "string",
+      "last_updated": "string"
+    },
+    "news": {
+      "articles": [
+        {
+          "title": "string",
+          "summary": "string",
+          "source": "string",
+          "url": "string",
+          "published_at": "string",
+          "related_symbols": [
+            "string"
+          ],
+          "sentiment": "string"
+        }
+      ],
+      "last_updated": "string"
+    },
+    "analysis": {
+      "analyses": [
+        {
+          "symbol": "string",
+          "name": "string",
+          "fundamental_metrics": {
+            "pe_ratio": "number",
+            "market_cap_billions": "number",
+            "revenue_growth_percent": "number",
+            "profit_margin_percent": "number",
+            "debt_to_equity": "number",
+            "dividend_yield_percent": "number"
+          },
+          "screener_data": {
+            "price_range_position": "number",
+            "volume_vs_average": "number",
+            "relative_strength": "number",
+            "volatility_index": "number"
+          },
+          "educational_insight": "string",
+          "recommendation": "string"
+        }
+      ],
+      "market_summary": "string",
+      "last_updated": "string"
+    },
+    "dashboard_summary": "string"
+  },
+  "example_response": {
+    "market_data": {
+      "stocks": [
+        {
+          "symbol": "sample string",
+          "name": "sample string",
+          "current_price": 0,
+          "previous_close": 0,
+          "open": 0,
+          "high": 0,
+          "low": 0,
+          "volume": 0,
+          "market_cap": 0,
+          "pe_ratio": 0,
+          "daily_change_percent": 0,
+          "weekly_change_percent": 0,
+          "fifty_two_week_high": 0,
+          "fifty_two_week_low": 0,
+          "historical_data": [
+            {
+              "date": "sample string",
+              "open": 0,
+              "high": 0,
+              "low": 0,
+              "close": 0,
+              "volume": 0
+            }
+          ]
+        }
+      ],
+      "market_status": "sample string",
+      "last_updated": "sample string"
+    },
+    "news": {
+      "articles": [
+        {
+          "title": "sample string",
+          "summary": "sample string",
+          "source": "sample string",
+          "url": "sample string",
+          "published_at": "sample string",
+          "related_symbols": [
+            "sample string"
+          ],
+          "sentiment": "sample string"
+        }
+      ],
+      "last_updated": "sample string"
+    },
+    "analysis": {
+      "analyses": [
+        {
+          "symbol": "sample string",
+          "name": "sample string",
+          "fundamental_metrics": {
+            "pe_ratio": 0,
+            "market_cap_billions": 0,
+            "revenue_growth_percent": 0,
+            "profit_margin_percent": 0,
+            "debt_to_equity": 0,
+            "dividend_yield_percent": 0
+          },
+          "screener_data": {
+            "price_range_position": 0,
+            "volume_vs_average": 0,
+            "relative_strength": 0,
+            "volatility_index": 0
+          },
+          "educational_insight": "sample string",
+          "recommendation": "sample string"
+        }
+      ],
+      "market_summary": "sample string",
+      "last_updated": "sample string"
+    },
+    "dashboard_summary": "sample string"
+  }
+}

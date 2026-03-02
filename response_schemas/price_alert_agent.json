@@ -1,0 +1,29 @@
+{
+  "agent_name": "Price Alert Agent",
+  "agent_id": "69a5235663b9aae72fb96a39",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "alerts_checked": { "type": "number" },
+    "alerts_triggered": {
+      "type": "array",
+      "items": {
+        "symbol": { "type": "string" },
+        "condition": { "type": "string" },
+        "target_price": { "type": "number" },
+        "current_price": { "type": "number" },
+        "triggered_at": { "type": "string" },
+        "message": { "type": "string" }
+      }
+    },
+    "current_prices": {
+      "type": "array",
+      "items": {
+        "symbol": { "type": "string" },
+        "price": { "type": "number" }
+      }
+    },
+    "next_check": { "type": "string" }
+  }
+}

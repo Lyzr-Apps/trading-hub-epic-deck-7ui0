@@ -1,0 +1,101 @@
+{
+  "agent_name": "Market Intelligence Coordinator",
+  "agent_id": "69a52356f92cf455a85ecc4e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "market_data": {
+      "type": "object",
+      "properties": {
+        "stocks": {
+          "type": "array",
+          "items": {
+            "symbol": { "type": "string" },
+            "name": { "type": "string" },
+            "current_price": { "type": "number" },
+            "previous_close": { "type": "number" },
+            "open": { "type": "number" },
+            "high": { "type": "number" },
+            "low": { "type": "number" },
+            "volume": { "type": "number" },
+            "market_cap": { "type": "number" },
+            "pe_ratio": { "type": "number" },
+            "daily_change_percent": { "type": "number" },
+            "weekly_change_percent": { "type": "number" },
+            "fifty_two_week_high": { "type": "number" },
+            "fifty_two_week_low": { "type": "number" },
+            "historical_data": {
+              "type": "array",
+              "items": {
+                "date": { "type": "string" },
+                "open": { "type": "number" },
+                "high": { "type": "number" },
+                "low": { "type": "number" },
+                "close": { "type": "number" },
+                "volume": { "type": "number" }
+              }
+            }
+          }
+        },
+        "market_status": { "type": "string" },
+        "last_updated": { "type": "string" }
+      }
+    },
+    "news": {
+      "type": "object",
+      "properties": {
+        "articles": {
+          "type": "array",
+          "items": {
+            "title": { "type": "string" },
+            "summary": { "type": "string" },
+            "source": { "type": "string" },
+            "url": { "type": "string" },
+            "published_at": { "type": "string" },
+            "related_symbols": { "type": "array", "items": { "type": "string" } },
+            "sentiment": { "type": "string" }
+          }
+        },
+        "last_updated": { "type": "string" }
+      }
+    },
+    "analysis": {
+      "type": "object",
+      "properties": {
+        "analyses": {
+          "type": "array",
+          "items": {
+            "symbol": { "type": "string" },
+            "name": { "type": "string" },
+            "fundamental_metrics": {
+              "type": "object",
+              "properties": {
+                "pe_ratio": { "type": "number" },
+                "market_cap_billions": { "type": "number" },
+                "revenue_growth_percent": { "type": "number" },
+                "profit_margin_percent": { "type": "number" },
+                "debt_to_equity": { "type": "number" },
+                "dividend_yield_percent": { "type": "number" }
+              }
+            },
+            "screener_data": {
+              "type": "object",
+              "properties": {
+                "price_range_position": { "type": "number" },
+                "volume_vs_average": { "type": "number" },
+                "relative_strength": { "type": "number" },
+                "volatility_index": { "type": "number" }
+              }
+            },
+            "educational_insight": { "type": "string" },
+            "recommendation": { "type": "string" }
+          }
+        },
+        "market_summary": { "type": "string" },
+        "last_updated": { "type": "string" }
+      }
+    },
+    "dashboard_summary": { "type": "string" }
+  }
+}

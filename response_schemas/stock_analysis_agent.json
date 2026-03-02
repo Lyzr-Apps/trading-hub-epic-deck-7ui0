@@ -1,0 +1,40 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69a5233422f1121a097a442c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "analyses": {
+      "type": "array",
+      "items": {
+        "symbol": { "type": "string" },
+        "name": { "type": "string" },
+        "fundamental_metrics": {
+          "type": "object",
+          "properties": {
+            "pe_ratio": { "type": "number" },
+            "market_cap_billions": { "type": "number" },
+            "revenue_growth_percent": { "type": "number" },
+            "profit_margin_percent": { "type": "number" },
+            "debt_to_equity": { "type": "number" },
+            "dividend_yield_percent": { "type": "number" }
+          }
+        },
+        "screener_data": {
+          "type": "object",
+          "properties": {
+            "price_range_position": { "type": "number" },
+            "volume_vs_average": { "type": "number" },
+            "relative_strength": { "type": "number" },
+            "volatility_index": { "type": "number" }
+          }
+        },
+        "educational_insight": { "type": "string" },
+        "recommendation": { "type": "string" }
+      }
+    },
+    "market_summary": { "type": "string" },
+    "last_updated": { "type": "string" }
+  }
+}

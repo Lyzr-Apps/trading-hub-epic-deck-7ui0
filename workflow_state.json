@@ -1,0 +1,64 @@
+{
+  "project": "StockPulse - Market Dashboard & Learning Tool",
+  "pattern": "Manager-Subagent + Independent Agent (Hybrid)",
+  "agents": {
+    "market_data_agent": {
+      "agent_id": "69a5233496e0e3e22def78ee",
+      "name": "Market Data Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.1,
+      "managed_by": "69a52356f92cf455a85ecc4e"
+    },
+    "news_aggregator_agent": {
+      "agent_id": "69a5233463b9aae72fb96a37",
+      "name": "News Aggregator Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.2,
+      "managed_by": "69a52356f92cf455a85ecc4e"
+    },
+    "stock_analysis_agent": {
+      "agent_id": "69a5233422f1121a097a442c",
+      "name": "Stock Analysis Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "managed_by": "69a52356f92cf455a85ecc4e"
+    },
+    "market_intelligence_coordinator": {
+      "agent_id": "69a52356f92cf455a85ecc4e",
+      "name": "Market Intelligence Coordinator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "managed_agents": [
+        "69a5233496e0e3e22def78ee",
+        "69a5233463b9aae72fb96a37",
+        "69a5233422f1121a097a442c"
+      ]
+    },
+    "price_alert_agent": {
+      "agent_id": "69a5235663b9aae72fb96a39",
+      "name": "Price Alert Agent",
+      "type": "independent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.1
+    }
+  },
+  "schedules": {
+    "price_alert_schedule": {
+      "schedule_id": "69a5235c25d4d77f732fed52",
+      "agent_id": "69a5235663b9aae72fb96a39",
+      "cron_expression": "*/15 * * * *",
+      "timezone": "UTC",
+      "is_active": false,
+      "message": "Check all active price alerts for NVDA, AAPL, TSLA, GOOGL, MSFT against user-defined thresholds. Report any triggered alerts and current prices for all tracked stocks."
+    }
+  }
+}

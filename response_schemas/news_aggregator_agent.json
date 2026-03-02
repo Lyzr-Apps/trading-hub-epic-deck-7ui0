@@ -1,0 +1,22 @@
+{
+  "agent_name": "News Aggregator Agent",
+  "agent_id": "69a5233463b9aae72fb96a37",
+  "agent_type": "text",
+  "accessor": "text",
+  "has_module_outputs": false,
+  "response_schema": {
+    "articles": {
+      "type": "array",
+      "items": {
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "source": { "type": "string" },
+        "url": { "type": "string" },
+        "published_at": { "type": "string" },
+        "related_symbols": { "type": "array", "items": { "type": "string" } },
+        "sentiment": { "type": "string" }
+      }
+    },
+    "last_updated": { "type": "string" }
+  }
+}
